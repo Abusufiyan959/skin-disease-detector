@@ -1,0 +1,298 @@
+{
+  "acne": {
+    "disease_name": "Acne Vulgaris",
+    "description": "Acne is a common skin condition that occurs when hair follicles become clogged with oil (sebum) and dead skin cells, causing pimples, blackheads, or nodules.",
+    "symptoms": [
+      "Whiteheads (closed clogged pores)",
+      "Blackheads (open clogged pores)",
+      "Small red, tender bumps (papules)",
+      "Pimples (pustules) with pus at their tips",
+      "Large, solid, painful lumps under the skin (nodules or cysts)"
+    ],
+    "causes": [
+      "Excess sebum (oil) production",
+      "Accumulation of dead skin cells",
+      "Bacterial growth (Propionibacterium acnes)",
+      "Hormonal fluctuations (puberty, menstrual cycles, stress)",
+      "Dietary triggers or pore-clogging cosmetics"
+    ],
+    "precautions": [
+      "Wash your face gently twice daily with a mild, non-comedogenic cleanser.",
+      "Avoid squeezing, picking, or popping pimples to prevent scarring and infection.",
+      "Use oil-free and non-comedogenic skin products and sunscreens.",
+      "Keep hair clean and off your face to avoid transferring oils.",
+      "Maintain a balanced diet and stay hydrated."
+    ],
+    "when_to_see_doctor": [
+      "Acne is severe, painful, or deep under the skin (nodular/cystic acne).",
+      "Over-the-counter treatments show no improvement after 6 to 8 weeks.",
+      "Acne leaves permanent dark spots or scars on your skin.",
+      "Pimples show signs of severe bacterial infection (pus, swelling, spreading redness)."
+    ],
+    "specialist": "Dermatologist (Skin Specialist)"
+  },
+  "eczema": {
+    "disease_name": "Eczema (Atopic Dermatitis)",
+    "description": "Eczema is a non-contagious inflammatory skin condition characterized by dry, red, intensely itchy, and sensitive skin patches.",
+    "symptoms": [
+      "Dry, sensitive, and cracked skin",
+      "Intense itching, especially at night",
+      "Red to brownish-gray patches on hands, feet, ankles, neck, or inner elbows",
+      "Small raised bumps that may ooze fluid when scratched",
+      "Thickened, scaly, or leathery skin areas"
+    ],
+    "causes": [
+      "Genetic predisposition and immune system dysregulation",
+      "Environmental allergens (dust, pollen, pet dander)",
+      "Harsh soaps, detergents, or synthetic fabrics",
+      "Cold, dry weather or sudden temperature changes",
+      "Emotional stress or physical anxiety"
+    ],
+    "precautions": [
+      "Keep skin thoroughly moisturized using thick creams or ointments immediately after bathing.",
+      "Avoid harsh soaps, scented detergents, and synthetic fabrics like wool.",
+      "Take short, warm (not hot) baths or showers.",
+      "Avoid scratching the affected areas; keep fingernails trimmed short.",
+      "Use a humidifier in dry indoor environments."
+    ],
+    "when_to_see_doctor": [
+      "The itchiness or pain interferes with your sleep or daily activities.",
+      "Skin looks infected (yellow crusts, pus, spreading red streaks, or fever).",
+      "Symptoms fail to improve despite consistent moisturizing and gentle care.",
+      "Eczema spreads rapidly across large areas of the body."
+    ],
+    "specialist": "Dermatologist (Skin Specialist)"
+  },
+  "melanoma": {
+    "disease_name": "Melanoma (Skin Cancer Risk)",
+    "description": "Melanoma is a serious and potentially life-threatening type of skin cancer that originates in melanocytes (pigment-producing cells). Early detection is critical.",
+    "symptoms": [
+      "Asymmetrical mole or skin growth (ABCDE rule: Asymmetry)",
+      "Irregular, scalloped, or notched borders (Border)",
+      "Multiple colors or uneven color distribution (Color: black, brown, red, blue)",
+      "Diameter larger than 6mm / pencil eraser (Diameter)",
+      "Evolving mole that changes in size, shape, color, or begins bleeding/itching (Evolving)"
+    ],
+    "causes": [
+      "Overexposure to ultraviolet (UV) radiation from sunlight or tanning beds",
+      "Fair skin, light hair, or history of severe sunburns",
+      "Family history of melanoma or high number of atypical moles",
+      "Weakened immune system"
+    ],
+    "precautions": [
+      "Schedule an immediate evaluation with a qualified dermatologist.",
+      "Apply broad-spectrum sunscreen (SPF 30 or higher) daily.",
+      "Wear protective clothing, wide-brimmed hats, and UV-blocking sunglasses outdoors.",
+      "Avoid outdoor sun exposure during peak hours (10 AM to 4 PM).",
+      "Never use tanning beds or UV tanning lamps."
+    ],
+    "when_to_see_doctor": [
+      "IMMEDIATE CONSULTATION REQUIRED: Any new mole or changing lesion.",
+      "A mole bleeds, oozes, itches, or becomes tender or painful.",
+      "A skin lesion changes color, shape, size, or border outline.",
+      "A dark spot appears under a fingernail or toenail without prior injury."
+    ],
+    "specialist": "Dermatologist / Surgical Oncologist"
+  },
+  "psoriasis": {
+    "disease_name": "Psoriasis",
+    "description": "Psoriasis is a chronic autoimmune skin disease that accelerates skin cell production, resulting in thick, silvery-white scales and itchy, dry patches.",
+    "symptoms": [
+      "Red patches of skin covered with thick, silvery scales",
+      "Dry, cracked skin that may bleed or itch",
+      "Itching, burning, or soreness around patches",
+      "Thickened, pitted, or ridged nails",
+      "Swollen and stiff joints (psoriatic arthritis risk)"
+    ],
+    "causes": [
+      "Autoimmune response causing rapid skin cell turnover",
+      "Genetic factors",
+      "Triggers such as stress, skin injuries, smoking, or heavy alcohol use",
+      "Infections like strep throat or cold weather"
+    ],
+    "precautions": [
+      "Keep skin hydrated with thick moisturizers or petroleum jelly.",
+      "Take warm baths with colloidal oatmeal or bath oils.",
+      "Expose skin to small, controlled amounts of sunlight (avoid sunburn).",
+      "Avoid skin injuries, scratches, or bug bites.",
+      "Manage stress levels through relaxation techniques."
+    ],
+    "when_to_see_doctor": [
+      "Psoriasis becomes widespread, severe, or painful.",
+      "Joint pain, swelling, or stiffness accompanies skin symptoms.",
+      "Skin patches show signs of infection (pus, fever).",
+      "Self-care measures do not provide relief."
+    ],
+    "specialist": "Dermatologist (Skin Specialist)"
+  },
+  "ringworm": {
+    "disease_name": "Ringworm (Tinea Corporis)",
+    "description": "Ringworm is a common fungal skin infection characterized by a red, ring-shaped, itchy rash. It is contagious and spreads through direct contact.",
+    "symptoms": [
+      "Ring-shaped rash with clearer skin in the center",
+      "Slightly raised, expanding borders with scaly texture",
+      "Itching, redness, or burning sensation",
+      "Round, flat patches of itchy skin"
+    ],
+    "causes": [
+      "Fungal infection (Dermatophytes)",
+      "Direct skin-to-skin contact with an infected person or animal",
+      "Contact with contaminated objects (towels, clothing, sports gear)",
+      "Warm, humid environments and damp clothing"
+    ],
+    "precautions": [
+      "Keep the affected skin clean, dry, and cool.",
+      "Do not share towels, clothing, comb, bedding, or personal items.",
+      "Wash hands thoroughly after touching infected areas or pets.",
+      "Wear breathable cotton clothing and change damp socks/clothes promptly.",
+      "Disinfect sports equipment and shared surfaces."
+    ],
+    "when_to_see_doctor": [
+      "The rash does not improve after 2 weeks of over-the-counter antifungal application.",
+      "The infection spreads to scalp, nails, or covers large body areas.",
+      "Skin becomes extremely red, warm, swollen, or leaks pus.",
+      "You have a weakened immune system or diabetes."
+    ],
+    "specialist": "Dermatologist / General Physician"
+  },
+  "rosacea": {
+    "disease_name": "Rosacea",
+    "description": "Rosacea is a chronic inflammatory skin condition primarily affecting the face, causing persistent redness, visible blood vessels, and inflammatory papules.",
+    "symptoms": [
+      "Facial redness and persistent flushing across cheek and nose",
+      "Visible small broken blood vessels (spider veins)",
+      "Swollen red bumps or pustules resembling acne",
+      "Burning or stinging sensation on face",
+      "Eye irritation or dry, red eyelids (ocular rosacea)"
+    ],
+    "causes": [
+      "Hormonal and vascular hyper-reactivity",
+      "Demodex skin mites or gut bacterial imbalance",
+      "Triggers: spicy foods, hot beverages, alcohol, sun, extreme temperatures",
+      "Genetic predisposition"
+    ],
+    "precautions": [
+      "Identify and avoid personal trigger foods and drinks.",
+      "Apply gentle, non-irritating broad-spectrum sunscreen daily.",
+      "Use lukewarm water and gentle cleansers on facial skin.",
+      "Protect face from cold winds with scarves or facial shields.",
+      "Avoid rubbing, scrubbing, or harsh chemical exfoliants."
+    ],
+    "when_to_see_doctor": [
+      "Facial redness becomes persistent or physically uncomfortable.",
+      "Bumps and pustules increase despite avoiding triggers.",
+      "Eyes feel dry, gritty, inflamed, or exhibit vision changes."
+    ],
+    "specialist": "Dermatologist (Skin Specialist)"
+  },
+  "vitiligo": {
+    "disease_name": "Vitiligo",
+    "description": "Vitiligo is an autoimmune condition where melanocytes stop producing pigment, causing irregular milky-white patches of de-pigmented skin.",
+    "symptoms": [
+      "Loss of skin color in patches (milky white macules)",
+      "Premature whitening of hair on scalp, eyelashes, eyebrows, or beard",
+      "Loss of color in tissues inside mouth and nose",
+      "Symmetrical distribution of white patches across both sides of body"
+    ],
+    "causes": [
+      "Autoimmune destruction of pigment-producing melanocytes",
+      "Genetic susceptibility",
+      "Environmental triggers such as severe sunburn, industrial chemicals, or physical trauma"
+    ],
+    "precautions": [
+      "Protect depigmented skin from sun exposure using broad-spectrum high SPF sunscreen.",
+      "Avoid skin injuries, cuts, and friction that may trigger new white patches (Koebner phenomenon).",
+      "Consider dermatological light therapy or topical repigmentation treatments.",
+      "Wear protective UV clothing when outdoors."
+    ],
+    "when_to_see_doctor": [
+      "White skin patches rapidly expand or appear across new body locations.",
+      "Depigmentation causes significant emotional or social distress.",
+      "Sunburned white patches become painful or blister."
+    ],
+    "specialist": "Dermatologist (Skin Specialist)"
+  },
+  "warts": {
+    "disease_name": "Warts (Verruca Vulgaris)",
+    "description": "Warts are benign skin growths caused by Human Papillomavirus (HPV) infection of the outer skin layer, resulting in rough, grainy bumps.",
+    "symptoms": [
+      "Small, grainy, fleshy, rough skin bumps",
+      "Flesh-colored, white, pink, or tan skin lesions",
+      "Tiny black dots in the center (clotted blood vessels)",
+      "Rough texture resembling cauliflower top"
+    ],
+    "causes": [
+      "Human Papillomavirus (HPV) skin infection",
+      "Direct skin contact with warts or contaminated moist surfaces (pool decks, showers)",
+      "Small cuts or breaks in skin that allow viral entry"
+    ],
+    "precautions": [
+      "Avoid touching, picking, or scratching warts to prevent spreading.",
+      "Wear sandals in public showers, locker rooms, and pool areas.",
+      "Do not use the same emery board or nail clipper on warts and healthy skin.",
+      "Keep hands and feet clean and dry."
+    ],
+    "when_to_see_doctor": [
+      "Warts are painful, bleeding, or change color.",
+      "Warts appear on face, lips, or genital areas.",
+      "Multiple warts multiply rapidly or fail to respond to home care.",
+      "You have diabetes or an immunocompromised condition."
+    ],
+    "specialist": "Dermatologist / Podiatrist"
+  },
+  "hives": {
+    "disease_name": "Hives (Urticaria)",
+    "description": "Hives are sudden, raised, intensely itchy red skin welts caused by histamine release in response to allergic triggers or physical stress.",
+    "symptoms": [
+      "Raised red or skin-colored welts (wheals) with defined borders",
+      "Intense itching, stinging, or burning feeling",
+      "Welts that change size, shape, and location within hours",
+      "Swelling under skin tissue (angioedema)"
+    ],
+    "causes": [
+      "Allergic reactions to foods, medications, insect stings, or pet dander",
+      "Physical triggers: heat, cold, pressure, sunlight, exercise",
+      "Bacterial or viral infections",
+      "Stress or environmental chemical exposure"
+    ],
+    "precautions": [
+      "Avoid known allergen triggers, harsh soaps, and tight clothing.",
+      "Apply cool compresses to soothe itchy skin welts.",
+      "Take over-the-counter non-drowsy antihistamines as directed.",
+      "Avoid hot showers and intense sun exposure during flare-ups."
+    ],
+    "when_to_see_doctor": [
+      "EMERGENCY ALERT: Swelling of lips, tongue, face, or difficulty breathing (Anaphylaxis).",
+      "Hives persist for more than 48 hours or cover large body areas.",
+      "Welts are painful, bruised, or leave long-lasting marks."
+    ],
+    "specialist": "Dermatologist / Allergist"
+  },
+  "impetigo": {
+    "disease_name": "Impetigo",
+    "description": "Impetigo is a highly contagious bacterial skin infection common in young children, producing red sores that break open and form honey-colored crusts.",
+    "symptoms": [
+      "Red sores that rupture easily and ooze fluid",
+      "Honey-colored crusts forming over healed sore centers",
+      "Itchy, fluid-filled blisters (bullous impetigo)",
+      "Sores around nose, mouth, hands, or diaper area"
+    ],
+    "causes": [
+      "Staphylococcus aureus or Streptococcus pyogenes bacterial infection",
+      "Bacterial entry through insect bites, cuts, or scraped skin",
+      "Close personal contact or sharing infected towels/clothing"
+    ],
+    "precautions": [
+      "Gently wash sores with warm water and antibacterial soap.",
+      "Cover sores with loose sterile gauze bandages to stop bacterial spread.",
+      "Wash infected clothing, bedding, and towels in hot water daily.",
+      "Keep child home from school/daycare until sores heal or antibiotics are taken for 24-48h."
+    ],
+    "when_to_see_doctor": [
+      "Sores spread rapidly, become painful, or leak pus.",
+      "Child develops a fever or swollen lymph glands.",
+      "Sores do not improve after 3 days of treatment."
+    ],
+    "specialist": "Pediatrician / Dermatologist"
+  }
+}
